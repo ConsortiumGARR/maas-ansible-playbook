@@ -1,5 +1,5 @@
-# postgres version number for debian 12
-maas_postgres_version_number: "15"
+# postgres version number for debian 13
+maas_postgres_version_number: "17"
 # latest compatible deb version of postgres
 maas_postgres_deb_name: "postgresql-{{ maas_postgres_version_number }}"
 
