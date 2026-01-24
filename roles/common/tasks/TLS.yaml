@@ -29,5 +29,5 @@
   when: generate_tls_cred and not tls_cert_stat.stat.exists
 
 - name: Configure TLS
-  ansible.builtin.command: maas config-tls enable {{ tls_key_path }} {{ tls_cert_path }}
+  ansible.builtin.command: maas config-tls enable {{ tls_key_path }} {{ tls_cert_path }} --yes --port {{ maas_https_port }} 
   changed_when: false
